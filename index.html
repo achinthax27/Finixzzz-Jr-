@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finixzzz Jr</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .intro {
+      text-align: center;
+      animation: fadeOut 2s ease forwards;
+      animation-delay: 3s;
+      padding: 20px;
+    }
+
+    .intro h1 {
+      font-size: 24px;
+    }
+
+    .site {
+      display: none;
+      text-align: center;
+      animation: fadeIn 1s ease forwards;
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      margin: 12px auto;
+      padding: 16px;
+      background: #ff0050; /* TikTok rose color */
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .btn.whatsapp {
+      background: #ff0050; /* TikTok rose color */
+    }
+
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Intro Screen -->
+  <div class="intro" id="intro">
+    
+    <h1>Hi I'm Finixzzz Jr</h1>
+  </div>
+
+  <!-- Main Site -->
+  <div class="site" id="site">
+    <h2>Contact Info</h2>
+
+    <a class="btn" href="https://wa.me/94720807027?text=Hello%20Finixzzz%20Jr%20I'm%20TikTok%20Friend" target="_blank">
+      WhatsApp Number - GET
+    </a>
+
+    <a class="btn whatsapp" href="https://whatsapp.com/channel/0029VbBbura60eBhmEs7eg1k" target="_blank">
+      WhatsApp Channel - GET
+    </a>
+
+    <a class="btn whatsapp" href="https://chat.whatsapp.com/EjNiAMogXxHLJrzCcRDnph" target="_blank">
+      WhatsApp Group - GET
+    </a>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById('site').style.display = 'block';
+    }, 3200);
+  </script>
+
+</body>
+</html>
